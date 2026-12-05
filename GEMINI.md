@@ -53,6 +53,8 @@ Untagged claims count as `[INTERNAL]`.
 - Answer first, then supporting detail.
 - Keep it short. Use tables only for comparisons.
 - Use the source labels from section 2 on each claim.
+- Keep headings short and plain; put context or explanations in a short sentence below, not in the title.
+- State things directly; avoid "not X, but Y" or "instead of X, Y" contrast phrasing.
 - Stop when the task is complete. Do not add unrequested extras.
 
 ## 8. Context efficiency
