@@ -15,11 +15,14 @@ If you are an AI agent that just cloned this repository, run the installer for t
   sh ./install.sh
   ```
 
+If your agent uses a different global rules path not listed below, copy `AGENTS.md` to your own global instructions path.
+
 ## Default Global Targets
 
 - **Antigravity / Gemini CLI:** `~/.gemini/GEMINI.md` (and `~/.gemini/antigravity/gemini.md` if present)
 - **Claude Code:** `~/.claude/CLAUDE.md`
-- **Codex / AGENTS.md-compatible agents:** `~/.codex/AGENTS.md`
+- **Codex:** `~/.codex/AGENTS.md`
+- **Other agents (if config dir exists):** `~/.hermes/AGENTS.md`, `~/.config/opencode/AGENTS.md`, `~/.agents/AGENTS.md`
 
 ## Files
 

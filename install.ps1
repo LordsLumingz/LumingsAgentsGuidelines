@@ -7,9 +7,17 @@ $targets = @(
     @{ Src = 'AGENTS.md'; Dst = Join-Path $env:USERPROFILE '.codex\AGENTS.md' }
 )
 
-$agyDir = Join-Path $env:USERPROFILE '.gemini\antigravity'
-if (Test-Path $agyDir) {
-    $targets += @{ Src = 'GEMINI.md'; Dst = Join-Path $agyDir 'gemini.md' }
+$optionalDirs = @(
+    @{ Dir = (Join-Path $env:USERPROFILE '.gemini\antigravity'); Src = 'GEMINI.md'; Name = 'gemini.md' },
+    @{ Dir = (Join-Path $env:USERPROFILE '.hermes'); Src = 'AGENTS.md'; Name = 'AGENTS.md' },
+    @{ Dir = (Join-Path $env:USERPROFILE '.config\opencode'); Src = 'AGENTS.md'; Name = 'AGENTS.md' },
+    @{ Dir = (Join-Path $env:USERPROFILE '.agents'); Src = 'AGENTS.md'; Name = 'AGENTS.md' }
+)
+
+foreach ($opt in $optionalDirs) {
+    if (Test-Path $opt.Dir) {
+        $targets += @{ Src = $opt.Src; Dst = Join-Path $opt.Dir $opt.Name }
+    }
 }
 
 foreach ($t in $targets) {

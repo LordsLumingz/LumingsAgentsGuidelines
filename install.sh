@@ -18,3 +18,9 @@ install_file "AGENTS.md" "$HOME/.codex/AGENTS.md"
 if [ -d "$HOME/.gemini/antigravity" ]; then
   install_file "GEMINI.md" "$HOME/.gemini/antigravity/gemini.md"
 fi
+
+for dir in "$HOME/.hermes" "$HOME/.config/opencode" "$HOME/.agents"; do
+  if [ -d "$dir" ]; then
+    install_file "AGENTS.md" "$dir/AGENTS.md"
+  fi
+done
